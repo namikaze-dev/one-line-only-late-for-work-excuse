@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
 """make.fun entry: One Line Only: The Late-for-Work Excuse Contest.
 
-Writes one line to /output/entry.txt: the funniest excuse for being
-late to work.
+Writes one line to /output/entry.txt: an excuse for being late
+that blames the front door instead of the narrator. The joke
+pretends the narrator was ready on time, then the door spins
+like a revolving door and spits its owner back into the
+hallway — twice — before finally letting them leave.
 """
 
+# The door does the revolving; the narrator is only the victim.
+# Blame the hardware, not the person who was ready on time.
 TEXT = "I was on time, but my front door decided to identify as a revolving door and sent me back inside twice."
 
 
